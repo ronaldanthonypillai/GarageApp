@@ -1,0 +1,49 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+/logs/
+/cache/
+
+# Temporary files
+/temp/
+/tmp/
+*.tmp
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.backup
+*.bak
+
+# Upload directories (keep structure but ignore content)
+/uploads/temp/
+/uploads/inventory/images/
+/uploads/inventory/qrcodes/
+/uploads/mechanic/
+/uploads/profile_pictures/
+
+# Database files
+*.sqlite
+*.db
+
+# Composer
+composer.phar
+
+# PHP
+*.php~

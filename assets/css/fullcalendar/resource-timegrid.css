@@ -1,0 +1,792 @@
+/* Schedule Calendar and Board View Styles */
+
+.fc-event {
+    cursor: pointer;
+}
+.fc-event-title {
+    font-weight: 500;
+}
+.fc-toolbar-title {
+    font-size: 1.2rem !important;
+}
+.select2-container .select2-selection--single {
+    height: 38px;
+    border: 1px solid #dee2e6;
+}
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+    line-height: 36px;
+}
+.select2-container--default .select2-selection--single .select2-selection__arrow {
+    height: 36px;
+}
+.view-toggle .btn {
+    padding: 0.375rem 1rem;
+}
+.view-toggle .btn i {
+    margin-right: 0.5rem;
+}
+.filter-section {
+    background-color: #F9FAFB;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border: 1px solid #E5E7EB;
+}
+
+/* Resource View Styling */
+.fc-resource-timeline .fc-resource-group,
+.fc-resourceTimeGrid-view .fc-datagrid-cell {
+    background-color: #f8f9fa;
+    font-weight: 600;
+}
+
+.fc-resourceTimeGrid-view .fc-datagrid-cell-cushion {
+    padding: 8px;
+    display: block;
+}
+
+.resource-title {
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 0;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Resource cells styling */
+.fc-resourceTimeGrid-view .fc-datagrid-cell {
+    border-bottom: 2px solid #e9ecef;
+    background-color: #f8f9fa;
+}
+
+.fc-resourceTimeGrid-view .fc-datagrid-cell:hover {
+    background-color: #e9ecef;
+}
+
+/* Resource grid lines */
+.fc-resourceTimeGrid-view .fc-timegrid-col-bg {
+    border-right: 1px solid #e5e7eb;
+}
+
+.fc-resourceTimeGrid-view .fc-timegrid-now-indicator-line {
+    z-index: 10;
+}
+
+/* Resource header spacing */
+.fc-resourceTimeGrid-view .fc-datagrid-header .fc-datagrid-cell {
+    height: 48px;
+}
+
+/* Enhanced Calendar Styling */
+.fc-day-today {
+    background-color: #f8f9ff !important;
+}
+
+/* Weekend days styling */
+.fc-day-sun, .fc-day-sat {
+    background-color: #fafafa !important;
+}
+
+/* Time slots styling */
+.fc-timegrid-slot {
+    height: 32px !important;
+    border-bottom: 1px solid #f0f0f0 !important;
+}
+
+/* Business hours highlight */
+.fc-timegrid-slot.fc-timegrid-slot-lane {
+    background: linear-gradient(0deg, #fcfcfc 0%, #ffffff 100%);
+}
+
+/* Hour labels styling */
+.fc-timegrid-axis {
+    background-color: #f8f9fa;
+    border-right: 2px solid #e9ecef;
+    font-weight: 500;
+}
+
+/* Day header styling */
+.fc-col-header-cell {
+    background-color: #f8f9fa;
+    border-bottom: 2px solid #e9ecef;
+    padding: 8px 0 !important;
+}
+
+.fc-col-header-cell-cushion {
+    padding: 8px !important;
+    color: #495057;
+    font-weight: 600 !important;
+}
+
+/* Weekend header special styling */
+.fc-day-sun .fc-col-header-cell-cushion,
+.fc-day-sat .fc-col-header-cell-cushion {
+    color: #dc3545;
+}
+
+/* Current time indicator */
+.fc-timegrid-now-indicator-line {
+    border-color: #dc3545 !important;
+}
+
+.fc-timegrid-now-indicator-arrow {
+    border-color: #dc3545 !important;
+    background-color: #dc3545 !important;
+}
+
+/* Time slot hover effect */
+.fc-timegrid-slot:hover {
+    background-color: #f8f9fa !important;
+}
+
+/* Current day column highlight */
+.fc-day-today .fc-timegrid-col-frame {
+    background-color: #f8f9ff !important;
+}
+
+/* Morning hours (6 AM - 12 PM) */
+.fc-timegrid-slot[data-time^="06"],
+.fc-timegrid-slot[data-time^="07"],
+.fc-timegrid-slot[data-time^="08"],
+.fc-timegrid-slot[data-time^="09"],
+.fc-timegrid-slot[data-time^="10"],
+.fc-timegrid-slot[data-time^="11"] {
+    background-color: #fff9f0 !important;
+}
+
+/* Afternoon hours (12 PM - 5 PM) */
+.fc-timegrid-slot[data-time^="12"],
+.fc-timegrid-slot[data-time^="13"],
+.fc-timegrid-slot[data-time^="14"],
+.fc-timegrid-slot[data-time^="15"],
+.fc-timegrid-slot[data-time^="16"],
+.fc-timegrid-slot[data-time^="17"] {
+    background-color: #f0f9ff !important;
+}
+
+/* Evening hours (6 PM - 11 PM) */
+.fc-timegrid-slot[data-time^="18"],
+.fc-timegrid-slot[data-time^="19"],
+.fc-timegrid-slot[data-time^="20"],
+.fc-timegrid-slot[data-time^="21"],
+.fc-timegrid-slot[data-time^="22"],
+.fc-timegrid-slot[data-time^="23"] {
+    background-color: #fff0f9 !important;
+}
+
+/* Night hours (12 AM - 5 AM) */
+.fc-timegrid-slot[data-time^="00"],
+.fc-timegrid-slot[data-time^="01"],
+.fc-timegrid-slot[data-time^="02"],
+.fc-timegrid-slot[data-time^="03"],
+.fc-timegrid-slot[data-time^="04"],
+.fc-timegrid-slot[data-time^="05"] {
+    background-color: #f0f0f9 !important;
+}
+
+/* Board view styling - Original Colors */
+.card-header.bg-secondary {
+    background-color: #4F46E5 !important;
+}
+
+.card-header.bg-primary {
+    background-color: #0EA5E9 !important;
+}
+
+.card-header.bg-success {
+    background-color: #10B981 !important;
+}
+
+/* Event styling - Original Colors */
+.fc-event {
+    border: none !important;
+    border-radius: 6px !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
+}
+
+.fc-event:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15) !important;
+}
+
+.fc-event-main {
+    padding: 4px 6px !important;
+}
+
+/* Work Order Status Colors - Professional & Clear */
+.fc-event.status-scheduled {
+    background: #4F46E5 !important; /* Royal Blue - Clear and Professional */
+    border: 1px solid #4338CA !important;
+    color: white !important;
+    box-shadow: 0 2px 4px rgba(79, 70, 229, 0.2) !important;
+}
+
+.fc-event.status-in-progress {
+    background: #F97316 !important; /* Professional Orange - Active and Engaging */
+    border: 1px solid #EA580C !important;
+    color: white !important;
+    box-shadow: 0 2px 4px rgba(249, 115, 22, 0.2) !important;
+}
+
+.fc-event.status-completed {
+    background: #059669 !important; /* Darker Emerald Green - Success and Completion */
+    border: 1px solid #047857 !important;
+    color: white !important;
+    box-shadow: 0 2px 4px rgba(5, 150, 105, 0.2) !important;
+}
+
+/* Board Headers - Matching Status Colors */
+.card-header.bg-secondary {
+    background: #4F46E5 !important; /* Scheduled */
+    border-bottom: none !important;
+}
+
+.card-header.bg-primary {
+    background: #F97316 !important; /* In Progress */
+    border-bottom: none !important;
+}
+
+.card-header.bg-success {
+    background: #059669 !important; /* Completed */
+    border-bottom: none !important;
+}
+
+/* Status Badge Styling */
+.badge-status-scheduled {
+    background: #4F46E5 !important;
+    color: white !important;
+    padding: 6px 12px !important;
+    border-radius: 6px !important;
+}
+
+.badge-status-in-progress {
+    background: #F97316 !important;
+    color: white !important;
+    padding: 6px 12px !important;
+    border-radius: 6px !important;
+}
+
+.badge-status-completed {
+    background: #059669 !important;
+    color: white !important;
+    padding: 6px 12px !important;
+    border-radius: 6px !important;
+}
+
+/* Filter section styling */
+.filter-section {
+    background-color: #F9FAFB;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border: 1px solid #E5E7EB;
+}
+
+/* Custom styles for the schedule interface */
+.btn-filter {
+    background-color: #F3F4F6;
+    border: 1px solid #E5E7EB;
+    color: #374151;
+    transition: all 0.2s ease;
+}
+
+.btn-filter:hover {
+    background-color: #E5E7EB;
+    color: #111827;
+}
+
+.btn-filter.active {
+    background-color: #4F46E5;
+    border-color: #4F46E5;
+    color: white;
+}
+
+/* Modal styling */
+.modal-content {
+    border-radius: 12px;
+    border: none;
+}
+
+.modal-header {
+    background-color: #F9FAFB;
+    border-bottom: 1px solid #E5E7EB;
+    border-radius: 12px 12px 0 0;
+}
+
+.btn-primary {
+    background-color: #4F46E5;
+    border-color: #4F46E5;
+}
+
+.btn-primary:hover {
+    background-color: #4338CA;
+    border-color: #4338CA;
+}
+
+.btn-secondary {
+    background-color: #6B7280;
+    border-color: #6B7280;
+}
+
+.btn-secondary:hover {
+    background-color: #4B5563;
+    border-color: #4B5563;
+}
+
+/* Option 1: Modern Vibrant Theme */
+/* Status Colors - More Vibrant */
+.fc-event.status-scheduled {
+    background-color: #6366F1 !important; /* Vibrant indigo */
+    border-color: #6366F1 !important;
+}
+
+.fc-event.status-in-progress {
+    background-color: #F97316 !important; /* Professional orange */
+    border-color: #F97316 !important;
+}
+
+.fc-event.status-completed {
+    background-color: #059669 !important; /* Darker green */
+    border-color: #059669 !important;
+}
+
+/* Board view headers - Matching Status Colors */
+.card-header.bg-secondary {
+    background-color: #6366F1 !important;
+}
+
+.card-header.bg-primary {
+    background-color: #F97316 !important;
+}
+
+.card-header.bg-success {
+    background-color: #059669 !important;
+}
+
+/* Time Periods - More Vibrant */
+/* Morning hours (6 AM - 12 PM) */
+.fc-timegrid-slot[data-time^="06"],
+.fc-timegrid-slot[data-time^="07"],
+.fc-timegrid-slot[data-time^="08"],
+.fc-timegrid-slot[data-time^="09"],
+.fc-timegrid-slot[data-time^="10"],
+.fc-timegrid-slot[data-time^="11"] {
+    background: linear-gradient(to right, #FFF7ED, #FFEDD5) !important;
+}
+
+/* Afternoon hours (12 PM - 5 PM) */
+.fc-timegrid-slot[data-time^="12"],
+.fc-timegrid-slot[data-time^="13"],
+.fc-timegrid-slot[data-time^="14"],
+.fc-timegrid-slot[data-time^="15"],
+.fc-timegrid-slot[data-time^="16"],
+.fc-timegrid-slot[data-time^="17"] {
+    background: linear-gradient(to right, #EFF6FF, #DBEAFE) !important;
+}
+
+/* Evening hours (6 PM - 11 PM) */
+.fc-timegrid-slot[data-time^="18"],
+.fc-timegrid-slot[data-time^="19"],
+.fc-timegrid-slot[data-time^="20"],
+.fc-timegrid-slot[data-time^="21"],
+.fc-timegrid-slot[data-time^="22"],
+.fc-timegrid-slot[data-time^="23"] {
+    background: linear-gradient(to right, #FDF4FF, #FAE8FF) !important;
+}
+
+/* Night hours (12 AM - 5 AM) */
+.fc-timegrid-slot[data-time^="00"],
+.fc-timegrid-slot[data-time^="01"],
+.fc-timegrid-slot[data-time^="02"],
+.fc-timegrid-slot[data-time^="03"],
+.fc-timegrid-slot[data-time^="04"],
+.fc-timegrid-slot[data-time^="05"] {
+    background: linear-gradient(to right, #EEF2FF, #E0E7FF) !important;
+}
+
+/* Enhanced Visual Elements */
+.fc-day-today {
+    background-color: #F0F9FF !important; /* Lighter blue for today */
+}
+
+.fc-day-today .fc-timegrid-col-frame {
+    background: linear-gradient(to right, #F0F9FF, #E0F2FE) !important;
+}
+
+/* Weekend styling */
+.fc-day-sun, .fc-day-sat {
+    background-color: #FAFAFA !important;
+}
+
+.fc-day-sun .fc-col-header-cell-cushion,
+.fc-day-sat .fc-col-header-cell-cushion {
+    color: #EF4444 !important; /* Bright red for weekends */
+}
+
+/* Current time indicator */
+.fc-timegrid-now-indicator-line {
+    border-color: #EF4444 !important; /* Bright red */
+}
+
+.fc-timegrid-now-indicator-arrow {
+    border-color: #EF4444 !important;
+    background-color: #EF4444 !important;
+}
+
+/* Event hover effects */
+.fc-event {
+    transition: all 0.2s ease !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
+}
+
+.fc-event:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15) !important;
+}
+
+/* Button styling */
+.btn-primary {
+    background-color: #6366F1 !important;
+    border-color: #6366F1 !important;
+}
+
+.btn-primary:hover {
+    background-color: #4F46E5 !important;
+    border-color: #4F46E5 !important;
+}
+
+/* Quick filter buttons */
+.btn-outline-secondary {
+    color: #4B5563;
+    border-color: #D1D5DB;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #F3F4F6;
+    color: #111827;
+    border-color: #9CA3AF;
+}
+
+.btn-outline-secondary.active {
+    background-color: #6366F1 !important;
+    border-color: #6366F1 !important;
+    color: white !important;
+}
+
+/* Filter section enhancement */
+.filter-section {
+    background: linear-gradient(to right, #F9FAFB, #F3F4F6);
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* Select2 enhancement */
+.select2-container--default .select2-selection--single {
+    border-color: #D1D5DB !important;
+    border-radius: 8px !important;
+}
+
+.select2-container--default .select2-results__option--highlighted[aria-selected] {
+    background-color: #6366F1 !important;
+}
+
+/* Time slot hover effect */
+.fc-timegrid-slot:hover {
+    background-color: rgba(99, 102, 241, 0.05) !important;
+}
+
+/* DateTimePicker custom styles */
+.xdsoft_datetimepicker .xdsoft_timepicker .xdsoft_time_box>div>div {
+    height: 30px;
+    line-height: 30px;
+    font-size: 14px;
+}
+.xdsoft_datetimepicker .xdsoft_calendar td, 
+.xdsoft_datetimepicker .xdsoft_calendar th {
+    font-size: 14px;
+}
+.xdsoft_datetimepicker .xdsoft_calendar td.xdsoft_current {
+    background: #0d6efd;
+    box-shadow: none;
+}
+.xdsoft_datetimepicker .xdsoft_timepicker .xdsoft_time_box>div>div.xdsoft_current {
+    background: #0d6efd;
+    box-shadow: none;
+}
+.xdsoft_datetimepicker .xdsoft_label>.xdsoft_select>div>.xdsoft_option.xdsoft_current {
+    background: #0d6efd;
+}
+.xdsoft_datetimepicker .xdsoft_calendar td:hover,
+.xdsoft_datetimepicker .xdsoft_timepicker .xdsoft_time_box>div>div:hover {
+    background: #e9ecef !important;
+    color: #212529 !important;
+}
+
+/* Time slot label alignment and format */
+.fc-timegrid-slot-label {
+    vertical-align: top !important;
+}
+
+.fc-timegrid-slot-label-cushion {
+    padding-top: 2px !important;
+}
+
+/* Ensure time labels are right-aligned */
+.fc-timegrid-axis-cushion {
+    max-width: none !important;
+    text-align: right !important;
+    padding-right: 8px !important;
+}
+
+/* Adjust the time column width */
+.fc .fc-timegrid-axis-frame {
+    min-width: 65px !important;
+}
+
+/* Ensure consistent height for time slots */
+.fc-timegrid-slot {
+    height: 48px !important;
+}
+
+/* Adjust the time grid divider */
+.fc-timegrid-axis-border {
+    border-right: 1px solid #ddd !important;
+}
+
+/* Make time labels more prominent */
+.fc-timegrid-axis-cushion {
+    font-weight: 600 !important;
+    color: #1a1a1a !important;
+    font-size: 1rem !important;
+    padding: 8px !important;
+    min-width: 75px !important;
+    text-align: center !important;
+    background-color: #f8f9fa !important;
+    border-right: 2px solid #e9ecef !important;
+    border-radius: 4px !important;
+}
+
+/* Enhance time column appearance */
+.fc .fc-timegrid-axis-frame {
+    min-width: 80px !important;
+    justify-content: center !important;
+    background-color: #f8f9fa !important;
+}
+
+/* Time column border */
+.fc-timegrid-axis {
+    border-right: 2px solid #e9ecef !important;
+    background-color: #f8f9fa !important;
+}
+
+/* Time slots styling */
+.fc-timegrid-slot-label {
+    vertical-align: middle !important;
+    font-weight: 600 !important;
+}
+
+.fc-timegrid-slot-label-cushion {
+    padding: 8px 4px !important;
+    color: #1a1a1a !important;
+}
+
+/* Time column hover effect */
+.fc-timegrid-axis:hover .fc-timegrid-axis-cushion {
+    background-color: #e9ecef !important;
+    transition: background-color 0.2s ease !important;
+}
+
+/* Current time slot highlight */
+.fc-timegrid-now-indicator-line {
+    border-width: 2px !important;
+}
+
+.fc-timegrid-now-indicator-arrow {
+    border-width: 6px !important;
+}
+
+/* Enhanced Today's Date Highlighting */
+.fc-day-today {
+    background: linear-gradient(rgba(109, 40, 217, 0.05), rgba(109, 40, 217, 0.1)) !important;
+    border: 2px solid #6D28D9 !important;
+    border-radius: 4px !important;
+}
+
+/* Today's column in week view */
+.fc-day-today .fc-timegrid-col-frame {
+    background: linear-gradient(rgba(109, 40, 217, 0.05), rgba(109, 40, 217, 0.1)) !important;
+    border-radius: 4px !important;
+}
+
+/* Today's date in month view */
+.fc-daygrid-day.fc-day-today .fc-daygrid-day-top {
+    background-color: #6D28D9 !important;
+    margin: 4px !important;
+    border-radius: 50% !important;
+    width: 32px !important;
+    height: 32px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.fc-daygrid-day.fc-day-today .fc-daygrid-day-number {
+    color: white !important;
+    font-weight: bold !important;
+    padding: 4px !important;
+}
+
+/* Enhanced header for today's column */
+.fc-day-today .fc-col-header-cell-cushion {
+    color: #6D28D9 !important;
+    font-weight: 700 !important;
+    position: relative !important;
+}
+
+.fc-day-today .fc-col-header-cell-cushion::after {
+    content: '(Today)' !important;
+    display: block !important;
+    font-size: 0.75em !important;
+    color: #6D28D9 !important;
+    font-weight: 600 !important;
+    margin-top: 2px !important;
+}
+
+/* Today indicator animation */
+@keyframes todayPulse {
+    0% { box-shadow: 0 0 0 0 rgba(109, 40, 217, 0.4); }
+    70% { box-shadow: 0 0 0 10px rgba(109, 40, 217, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(109, 40, 217, 0); }
+}
+
+.fc-day-today {
+    animation: todayPulse 2s infinite !important;
+}
+
+/* Current time indicator enhancement */
+.fc-timegrid-now-indicator-line {
+    border-color: #6D28D9 !important;
+    border-width: 2px !important;
+    box-shadow: 0 0 8px rgba(109, 40, 217, 0.4) !important;
+}
+
+.fc-timegrid-now-indicator-arrow {
+    border-color: #6D28D9 !important;
+    border-width: 6px !important;
+    filter: drop-shadow(0 0 2px rgba(109, 40, 217, 0.4)) !important;
+}
+
+/* Weekend styling enhancement */
+.fc-day-sun, .fc-day-sat {
+    background-color: #fafafa !important;
+    border-radius: 4px !important;
+}
+
+/* Header date enhancement */
+.fc-col-header-cell {
+    padding: 8px 0 !important;
+    background: linear-gradient(to bottom, #f8f9fa, #ffffff) !important;
+    border-bottom: 2px solid #e9ecef !important;
+}
+
+.fc-col-header-cell-cushion {
+    padding: 6px 8px !important;
+    font-weight: 600 !important;
+    color: #374151 !important;
+    text-decoration: none !important;
+}
+
+/* Today button enhancement */
+.fc-today-button {
+    background-color: #6D28D9 !important;
+    border-color: #6D28D9 !important;
+    box-shadow: 0 2px 4px rgba(109, 40, 217, 0.2) !important;
+    font-weight: 600 !important;
+    padding: 8px 16px !important;
+    border-radius: 6px !important;
+}
+
+.fc-today-button:hover {
+    background-color: #5B21B6 !important;
+    border-color: #5B21B6 !important;
+    box-shadow: 0 4px 6px rgba(109, 40, 217, 0.3) !important;
+}
+
+.fc-today-button:focus {
+    box-shadow: 0 0 0 3px rgba(109, 40, 217, 0.3) !important;
+    outline: none !important;
+}
+
+/* Overdue Event Styling */
+.overdue-event {
+    border-color: #DC2626 !important;
+    border-width: 2px !important;
+}
+
+/* Month view overdue event styling */
+.fc-daygrid-day-events .overdue-event {
+    background-color: #DC2626 !important;
+    border-color: #B91C1C !important;
+    color: white !important;
+}
+
+.fc-daygrid-day-events .overdue-event:hover {
+    background-color: #B91C1C !important;
+    box-shadow: 0 4px 6px rgba(220, 38, 38, 0.3) !important;
+}
+
+.fc-daygrid-day-events .overdue-event .fc-event-title {
+    font-weight: 600 !important;
+}
+
+.fc-daygrid-day-events .overdue-event .fc-event-time {
+    font-weight: 600 !important;
+    color: #FECACA !important;
+}
+
+/* Exclamation icon for overdue items */
+.fc-daygrid-day-events .overdue-event .bi-exclamation-triangle-fill {
+    color: #FEF2F2 !important;
+    margin-right: 3px;
+}
+
+/* Priority indicator styling */
+.priority-indicator {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 4px;
+    vertical-align: middle;
+}
+
+/* Custom styling for month view events */
+.fc-daygrid-event {
+    padding: 2px 4px !important;
+    margin-bottom: 2px !important;
+    border-radius: 4px !important;
+    border-left-width: 3px !important;
+}
+
+/* Adjust spacing in month view */
+.fc-daygrid-day-events {
+    margin-bottom: 0 !important;
+    padding: 2px !important;
+}
+
+/* Make month view events more distinct */
+.fc-daygrid-day-bottom {
+    padding-top: 1px !important;
+}
+
+.fc-daygrid-more-link {
+    background-color: #f3f4f6 !important;
+    border-radius: 4px !important;
+    padding: 1px 5px !important;
+    font-size: 0.8em !important;
+    font-weight: 500 !important;
+    margin-top: 2px !important;
+}

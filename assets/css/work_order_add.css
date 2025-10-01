@@ -1,0 +1,428 @@
+/* Work Order Add Styles */
+
+/* Repair Item Card Styling */
+.repair-item-card {
+    border-left: 4px solid #0d6efd;
+    margin-bottom: 1rem;
+}
+
+.defect-card {
+    border-left: 4px solid #ffc107;
+    background-color: #f9f9f9;
+}
+
+.defect-card:hover {
+    background-color: #f3f3f3;
+}
+
+.mechanic-schedule {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+/* Select2 Container Styling */
+.select2-container {
+    width: 100% !important;
+}
+
+/* Custom style to make defect label text black */
+.repair-item-assignment p.text-warning {
+    color: #000000 !important;
+}
+
+/* Custom section header styles with better contrast */
+.card-header.bg-warning {
+    background-color: #e69b00 !important; /* Darker yellow */
+    color: #000000 !important; /* Black text for better contrast */
+    font-weight: bold;
+}
+
+.card-header.bg-info {
+    background-color: #0077b6 !important; /* Darker blue */
+    color: #ffffff !important; /* White text for better contrast */
+    font-weight: bold;
+}
+
+/* Make text in section headers more readable */
+.card-header h5 {
+    text-shadow: 0px 0px 1px rgba(0,0,0,0.2);
+}
+
+/* Improve subheading contrast */
+h6.text-warning {
+    color: #e69b00 !important; /* Darker yellow to match header */
+    font-weight: bold;
+}
+
+h6.text-info {
+    color: #0077b6 !important; /* Darker blue to match header */
+    font-weight: bold;
+}
+
+/* Improve alert contrast in specific sections */
+.card-body .alert-info {
+    background-color: #e6f3f8 !important;
+    border-color: #0077b6 !important;
+    color: #004e7c !important;
+}
+
+/* Better icon visibility */
+.alert-info i.bi-info-circle {
+    color: #0077b6 !important;
+}
+
+/* Standardize form controls */
+.form-control, .form-select, .select2-container--default .select2-selection--single {
+    height: 38px !important;
+    line-height: 1.5 !important;
+    padding: 0.375rem 0.75rem !important;
+}
+
+.select2-container--default .select2-selection--single {
+    display: flex !important;
+    align-items: center !important;
+    border: 1px solid #ced4da !important;
+    border-radius: 0.25rem !important;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__arrow {
+    height: 36px !important;
+}
+
+/* Input groups with consistent styling */
+.input-group > .form-control,
+.input-group > .form-select {
+    height: 38px !important;
+}
+
+/* DateTimePicker custom styles */
+.xdsoft_datetimepicker .xdsoft_timepicker .xdsoft_time_box>div>div {
+    height: 30px;
+    line-height: 30px;
+    font-size: 14px;
+}
+
+.xdsoft_datetimepicker .xdsoft_calendar td, 
+.xdsoft_datetimepicker .xdsoft_calendar th {
+    font-size: 14px;
+}
+
+.xdsoft_datetimepicker .xdsoft_calendar td.xdsoft_current {
+    background: #0d6efd;
+    box-shadow: none;
+}
+
+.xdsoft_datetimepicker .xdsoft_timepicker .xdsoft_time_box>div>div.xdsoft_current {
+    background: #0d6efd;
+    box-shadow: none;
+}
+
+.xdsoft_datetimepicker .xdsoft_label>.xdsoft_select>div>.xdsoft_option.xdsoft_current {
+    background: #0d6efd;
+}
+
+.xdsoft_datetimepicker .xdsoft_calendar td:hover,
+.xdsoft_datetimepicker .xdsoft_timepicker .xdsoft_time_box>div>div:hover {
+    background: #e9ecef !important;
+    color: #212529 !important;
+}
+
+/* Section spacing and visual improvements */
+.card.mb-4 {
+    transition: box-shadow 0.2s ease;
+}
+
+.card.mb-4:hover {
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Sticky sidebar improvements */
+.sticky-top {
+    z-index: 1020;
+}
+
+/* Progress card styling */
+.progress-item {
+    padding: 0.25rem 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.progress-item:last-child {
+    border-bottom: none;
+}
+
+/* Multi-select styling */
+.select2-container--default .select2-selection--multiple {
+    min-height: 38px !important;
+    border: 1px solid #ced4da !important;
+    border-radius: 0.25rem !important;
+}
+
+.select2-container--default .select2-selection--multiple .select2-selection__choice {
+    background-color: #0d6efd;
+    color: white;
+}
+
+/* Ensure Select2 dropdown width matches the input */
+.select2-container {
+    width: 100% !important;
+}
+
+.form-control:focus, 
+.form-select:focus,
+.select2-container--focus .select2-selection,
+.form-check-input:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* Enhanced validation styles */
+.was-validated .form-control:valid,
+.was-validated .form-select:valid,
+.form-control.is-valid,
+.form-select.is-valid {
+    border-color: #198754;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='%23198754' d='M2.3 6.73L.6 4.53c-.4-1.04.46-1.4 1.1-.8l1.1 1.4 3.4-3.8c.6-.63 1.6-.27 1.2.7l-4 4.6c-.43.5-.8.4-1.1.1z'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right calc(0.375em + 0.1875rem) center;
+    background-size: calc(0.75em + 0.375rem) calc(0.75em + 0.375rem);
+}
+
+.was-validated .form-control:invalid,
+.was-validated .form-select:invalid,
+.form-control.is-invalid,
+.form-select.is-invalid {
+    border-color: #dc3545;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' width='12' height='12' fill='none' stroke='%23dc3545'%3e%3ccircle cx='6' cy='6' r='4.5'/%3e%3cpath stroke-linejoin='round' d='M5.8 3.6h.4L6 6.5z'/%3e%3ccircle cx='6' cy='8.2' r='.6' fill='%23dc3545' stroke='none'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right calc(0.375em + 0.1875rem) center;
+    background-size: calc(0.75em + 0.375rem) calc(0.75em + 0.375rem);
+}
+
+/* Custom Tab Styling */
+#workOrderTabs {
+    border-bottom: 1px solid #dee2e6;
+    margin-bottom: 1.5rem;
+}
+
+#workOrderTabs .nav-item {
+    margin-bottom: -1px;
+}
+
+#workOrderTabs .nav-link {
+    border: 1px solid transparent;
+    border-top-left-radius: 0.25rem;
+    border-top-right-radius: 0.25rem;
+    padding: 0.75rem 1.25rem;
+    font-weight: 500;
+    color: #6c757d;
+    position: relative;
+    transition: all 0.2s ease;
+}
+
+#workOrderTabs .nav-link:hover {
+    color: #495057;
+    background-color: #f8f9fa;
+    border-color: #dee2e6 #dee2e6 #fff;
+}
+
+#workOrderTabs .nav-link.active {
+    color: #0d6efd;
+    background-color: #fff;
+    border-color: #dee2e6 #dee2e6 #fff;
+    font-weight: 600;
+}
+
+#workOrderTabs .nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background-color: #0d6efd;
+}
+
+#workOrderTabs .nav-link i {
+    margin-right: 0.5rem;
+}
+
+.tab-content > .tab-pane {
+    padding: 1rem 0;
+}
+
+/* Enhanced Tab-specific colors with backgrounds */
+
+/* Repair Information Tab - Blue */
+#repair-info-tab {
+    color: #0d6efd;
+    background-color: rgba(13, 110, 253, 0.1);
+    border: 1px solid rgba(13, 110, 253, 0.2);
+    border-bottom: none;
+}
+
+#repair-info-tab.active {
+    color: white !important;
+    background-color: #0d6efd !important;
+    border-color: #0d6efd;
+}
+
+#repair-info-tab.active::after {
+    background-color: #0d6efd !important;
+}
+
+#repair-info-tab:hover:not(.active) {
+    background-color: rgba(13, 110, 253, 0.2);
+    color: #0d6efd;
+}
+
+/* Repair Items Tab - Green */
+#repair-items-tab {
+    color: #198754;
+    background-color: rgba(25, 135, 84, 0.1);
+    border: 1px solid rgba(25, 135, 84, 0.2);
+    border-bottom: none;
+}
+
+#repair-items-tab.active {
+    color: white !important;
+    background-color: #198754 !important;
+    border-color: #198754;
+}
+
+#repair-items-tab.active::after {
+    background-color: #198754 !important;
+}
+
+#repair-items-tab:hover:not(.active) {
+    background-color: rgba(25, 135, 84, 0.2);
+    color: #198754;
+}
+
+/* Mechanic Assignment Tab - Orange */
+#mechanic-assignment-tab {
+    color: #fd7e14;
+    background-color: rgba(253, 126, 20, 0.1);
+    border: 1px solid rgba(253, 126, 20, 0.2);
+    border-bottom: none;
+}
+
+#mechanic-assignment-tab.active {
+    color: white !important;
+    background-color: #fd7e14 !important;
+    border-color: #fd7e14;
+}
+
+#mechanic-assignment-tab.active::after {
+    background-color: #fd7e14 !important;
+}
+
+#mechanic-assignment-tab:hover:not(.active) {
+    background-color: rgba(253, 126, 20, 0.2);
+    color: #fd7e14;
+}
+
+/* Enhanced transitions and spacing */
+#workOrderTabs .nav-link {
+    transition: all 0.3s ease;
+    margin-right: 4px;
+    border-radius: 8px 8px 0 0;
+    font-weight: 500;
+}
+
+/* ===== NEW MINIMAL UX IMPROVEMENTS ===== */
+
+/* Enhanced Tab Styling - Minimal Code, Big Impact */
+#workOrderTabs .nav-link {
+    border-radius: 12px 12px 0 0;
+    margin-right: 8px;
+    font-weight: 600;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0, 0.2, 1);
+}
+
+#workOrderTabs .nav-link.active {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Better Button States - Minimal Code, Big Impact */
+.btn-primary {
+    background: linear-gradient(135deg, #0d6efd 0%, #0b5ed7 100%);
+    border: none;
+    border-radius: 8px;
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(13, 110, 253, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(13, 110, 253, 0.4);
+}
+
+/* Enhanced Form Sections - Minimal Code, Big Impact */
+.form-section {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-left: 4px solid #0d6efd;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.form-section-header {
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #e9ecef;
+}
+
+/* Better Empty States - Minimal Code, Big Impact */
+.empty-state {
+    text-align: center;
+    padding: 3rem 2rem;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-radius: 12px;
+    border: 2px dashed #dee2e6;
+}
+
+.empty-state-icon {
+    font-size: 4rem;
+    color: #6c757d;
+    margin-bottom: 1rem;
+}
+
+/* Enhanced Work Order Summary - Minimal Code, Big Impact */
+.work-order-summary {
+    position: sticky;
+    top: 2rem;
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+    border: 1px solid #e9ecef;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.summary-header {
+    background: linear-gradient(135deg, #0d6efd 0%, #0b5ed7 100%);
+    color: white;
+    padding: 1rem 1.5rem;
+    border-radius: 12px 12px 0 0;
+    font-weight: 600;
+}
+
+/* Responsive Improvements - Minimal Code, Big Impact */
+@media (max-width: 768px) {
+    .form-section {
+        padding: 1rem;
+        margin-bottom: 1rem;
+    }
+    
+    #workOrderTabs .nav-link {
+        font-size: 0.875rem;
+        padding: 0.5rem 0.75rem;
+    }
+}
